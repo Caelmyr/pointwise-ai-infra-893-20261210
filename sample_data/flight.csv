@@ -1,0 +1,9 @@
+slip,session,person,material,water,order,first,second,quality
+hot-0000,sip-1,jury-0000,leaf-11,hot,AB,10,12,1
+hot-0001,sip-1,jury-0001,leaf-11,hot,AB,10,12,1
+hot-0002,sip-1,jury-0002,leaf-11,hot,BA,12,10,1
+hot-0003,sip-1,jury-0003,leaf-11,hot,BA,12,10,1
+cold-0000,sip-1,jury-0000,leaf-11,cold,AB,10,12,1
+cold-0001,sip-1,jury-0001,leaf-11,cold,AB,10,12,1
+cold-0002,sip-1,jury-0002,leaf-11,cold,BA,12,10,1
+cold-0003,sip-1,jury-0003,leaf-11,cold,BA,12,10,1

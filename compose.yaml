@@ -1,0 +1,9 @@
+services:
+  app:
+    build: .
+    ports:
+      - "127.0.0.1:18841:8080"
+    volumes:
+      - tea-pantry:/pantry
+volumes:
+  tea-pantry:

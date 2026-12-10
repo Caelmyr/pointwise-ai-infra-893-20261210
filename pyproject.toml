@@ -1,0 +1,6 @@
+[project]
+name = "steeppanel"
+version = "0.1.0"
+description = "Blind tasting and tea pouch production workbench"
+requires-python = ">=3.11"
+dependencies = []
