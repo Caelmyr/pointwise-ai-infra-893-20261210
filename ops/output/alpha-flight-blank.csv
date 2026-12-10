@@ -1,0 +1,4 @@
+slip,session,material,water,observer,trace
+cold-blank,sip-A,leaf-11,cold,marshal,5
+cold-recheck,sip-A,leaf-11,cold,marshal,1
+hot-blank,sip-A,leaf-11,hot,marshal,0

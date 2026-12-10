@@ -9,6 +9,7 @@ from ..pantry import weigh_out
 class Line:
     def __init__(self,db,pantry,catalog):
         self.db,self.pantry,self.catalog = db,pantry,catalog
+        self.gate = None
         db.executescript('''
             CREATE TABLE IF NOT EXISTS packing (name TEXT PRIMARY KEY,request TEXT NOT NULL,output TEXT NOT NULL,
                 served TEXT);
@@ -21,8 +22,10 @@ class Line:
         approval = self.catalog.approval(blend)
         if not approval or water not in approval['scope']:
             raise ValueError('blend is unavailable for this temperature')
+        release = self.gate.require_water(blend,water) if self.gate is not None else None
         required = formula.grams(water,count)
-        return dict(blend=blend,water=water,count=count,grams=required,approval=approval) | weigh_out(self.pantry,required,allowed)
+        return dict(blend=blend,water=water,count=count,grams=required,approval=approval,
+                    release=release) | weigh_out(self.pantry,required,allowed)
 
     def pack(self,name,blend,water,count,allowed=None):
         name = key(name,'batch')

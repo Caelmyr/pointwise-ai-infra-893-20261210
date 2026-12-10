@@ -1,0 +1,725 @@
+{
+  "normal_sample": {
+    "batch": "small-order",
+    "grams": {
+      "newleaf": 12,
+      "peel": 4
+    },
+    "leaf11_charge_on_first_run": 0,
+    "leaf11_taken_now": 84,
+    "replay_pouches": 2,
+    "replay_leaf11_taken": 84,
+    "audit_correct": true,
+    "collection": "shop",
+    "first_run": false
+  },
+  "flights": {
+    "alpha_digest": "ee57aea1bfb24521134affee3a31719ab61c68271d4a2ca2330f37e9fb94bbf5",
+    "beta_digest": "8f02a2c0372e9491968be33639c4ea79cfbe6b14956090641c29ad1a3f9a18e5",
+    "replay_created": false,
+    "same_identity_conflict": "flight name already reflects different source evidence",
+    "overlap": [
+      {
+        "kind": "flight",
+        "exact": [],
+        "different": [
+          "cold-0004",
+          "cold-0005",
+          "cold-0006",
+          "cold-0007",
+          "hot-0000",
+          "hot-0001",
+          "hot-0002",
+          "hot-0003"
+        ],
+        "first_only": [],
+        "last_only": []
+      },
+      {
+        "kind": "blank",
+        "exact": [],
+        "different": [
+          "cold-blank",
+          "cold-recheck",
+          "hot-blank"
+        ],
+        "first_only": [],
+        "last_only": []
+      }
+    ],
+    "board_identical": true,
+    "board_water_change": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "alpha_blanks": {
+      "rows": 3,
+      "above": 1,
+      "by_water": {
+        "hot": 0,
+        "cold": 1
+      }
+    },
+    "beta_blanks": {
+      "rows": 3,
+      "above": 1,
+      "by_water": {
+        "hot": 0,
+        "cold": 1
+      }
+    },
+    "alpha_water": {
+      "hot": {
+        "forms": 4,
+        "usable": 4,
+        "weight": 4,
+        "weighted_total": 8,
+        "average": [
+          2,
+          1
+        ],
+        "spread": [
+          0,
+          1
+        ],
+        "range": [
+          2,
+          2
+        ]
+      },
+      "cold": {
+        "forms": 4,
+        "usable": 4,
+        "weight": 4,
+        "weighted_total": 8,
+        "average": [
+          2,
+          1
+        ],
+        "spread": [
+          16,
+          1
+        ],
+        "range": [
+          -2,
+          6
+        ]
+      }
+    },
+    "beta_water": {
+      "hot": {
+        "forms": 4,
+        "usable": 4,
+        "weight": 4,
+        "weighted_total": 8,
+        "average": [
+          2,
+          1
+        ],
+        "spread": [
+          0,
+          1
+        ],
+        "range": [
+          2,
+          2
+        ]
+      },
+      "cold": {
+        "forms": 4,
+        "usable": 4,
+        "weight": 4,
+        "weighted_total": 8,
+        "average": [
+          2,
+          1
+        ],
+        "spread": [
+          16,
+          1
+        ],
+        "range": [
+          -2,
+          6
+        ]
+      }
+    }
+  },
+  "scoped_evidence": {
+    "alpha": {
+      "flight": "alpha-flight",
+      "trial": "orchard",
+      "digest": "ee57aea1bfb24521134affee3a31719ab61c68271d4a2ca2330f37e9fb94bbf5",
+      "lot": "leaf-11",
+      "sessions": [
+        {
+          "session": "sip-A",
+          "waters": [
+            {
+              "water": "hot",
+              "lot": "leaf-11",
+              "threshold": 3,
+              "supported": true,
+              "reasons": [],
+              "forms": 4,
+              "usable": 4,
+              "weight": 4,
+              "average": [
+                2,
+                1
+              ],
+              "spread": [
+                0,
+                1
+              ],
+              "range": [
+                2,
+                2
+              ],
+              "order_forms": {
+                "AB": 2,
+                "BA": 2
+              },
+              "order_means": {
+                "AB": [
+                  2,
+                  1
+                ],
+                "BA": [
+                  2,
+                  1
+                ]
+              },
+              "controls": {
+                "total": 1,
+                "clean": [
+                  {
+                    "slip": "hot-blank",
+                    "session": "sip-A",
+                    "material": "leaf-11",
+                    "water": "hot",
+                    "observer": "marshal",
+                    "trace": 0
+                  }
+                ],
+                "above_limit": [],
+                "foreign_lots": []
+              }
+            },
+            {
+              "water": "cold",
+              "lot": "leaf-11",
+              "threshold": 3,
+              "supported": false,
+              "reasons": [
+                "order means differ (AB [6, 1] vs BA [-2, 1]): cup position is confounded with presentation order",
+                "1 over-limit palate control(s) on the candidate lot for this water (threshold 3)"
+              ],
+              "forms": 4,
+              "usable": 4,
+              "weight": 4,
+              "average": [
+                2,
+                1
+              ],
+              "spread": [
+                16,
+                1
+              ],
+              "range": [
+                -2,
+                6
+              ],
+              "order_forms": {
+                "AB": 2,
+                "BA": 2
+              },
+              "order_means": {
+                "AB": [
+                  6,
+                  1
+                ],
+                "BA": [
+                  -2,
+                  1
+                ]
+              },
+              "controls": {
+                "total": 2,
+                "clean": [
+                  {
+                    "slip": "cold-recheck",
+                    "session": "sip-A",
+                    "material": "leaf-11",
+                    "water": "cold",
+                    "observer": "marshal",
+                    "trace": 1
+                  }
+                ],
+                "above_limit": [
+                  {
+                    "slip": "cold-blank",
+                    "session": "sip-A",
+                    "material": "leaf-11",
+                    "water": "cold",
+                    "observer": "marshal",
+                    "trace": 5
+                  }
+                ],
+                "foreign_lots": []
+              }
+            }
+          ]
+        }
+      ],
+      "scope": [
+        "hot"
+      ],
+      "unsupported": [
+        {
+          "water": "cold",
+          "blockers": [
+            {
+              "session": "sip-A",
+              "reasons": [
+                "order means differ (AB [6, 1] vs BA [-2, 1]): cup position is confounded with presentation order",
+                "1 over-limit palate control(s) on the candidate lot for this water (threshold 3)"
+              ]
+            }
+          ]
+        }
+      ],
+      "foreign_control_lots": []
+    },
+    "beta": {
+      "flight": "beta-flight",
+      "trial": "orchard",
+      "digest": "8f02a2c0372e9491968be33639c4ea79cfbe6b14956090641c29ad1a3f9a18e5",
+      "lot": "leaf-11",
+      "sessions": [
+        {
+          "session": "sip-B",
+          "waters": [
+            {
+              "water": "hot",
+              "lot": "leaf-11",
+              "threshold": 3,
+              "supported": true,
+              "reasons": [],
+              "forms": 4,
+              "usable": 4,
+              "weight": 4,
+              "average": [
+                2,
+                1
+              ],
+              "spread": [
+                0,
+                1
+              ],
+              "range": [
+                2,
+                2
+              ],
+              "order_forms": {
+                "AB": 2,
+                "BA": 2
+              },
+              "order_means": {
+                "AB": [
+                  2,
+                  1
+                ],
+                "BA": [
+                  2,
+                  1
+                ]
+              },
+              "controls": {
+                "total": 1,
+                "clean": [
+                  {
+                    "slip": "hot-blank",
+                    "session": "sip-B",
+                    "material": "leaf-11",
+                    "water": "hot",
+                    "observer": "marshal",
+                    "trace": 0
+                  }
+                ],
+                "above_limit": [],
+                "foreign_lots": []
+              }
+            },
+            {
+              "water": "cold",
+              "lot": "leaf-11",
+              "threshold": 3,
+              "supported": true,
+              "reasons": [],
+              "forms": 4,
+              "usable": 4,
+              "weight": 4,
+              "average": [
+                2,
+                1
+              ],
+              "spread": [
+                16,
+                1
+              ],
+              "range": [
+                -2,
+                6
+              ],
+              "order_forms": {
+                "AB": 2,
+                "BA": 2
+              },
+              "order_means": {
+                "AB": [
+                  2,
+                  1
+                ],
+                "BA": [
+                  2,
+                  1
+                ]
+              },
+              "controls": {
+                "total": 1,
+                "clean": [
+                  {
+                    "slip": "cold-recheck",
+                    "session": "sip-B",
+                    "material": "leaf-11",
+                    "water": "cold",
+                    "observer": "marshal",
+                    "trace": 1
+                  }
+                ],
+                "above_limit": [],
+                "foreign_lots": [
+                  "leaf-10"
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "scope": [
+        "hot",
+        "cold"
+      ],
+      "unsupported": [],
+      "foreign_control_lots": [
+        "leaf-10"
+      ]
+    }
+  },
+  "approvals": {
+    "existing": {
+      "blend": "orchard",
+      "flight": "sellable",
+      "scope": [
+        "hot",
+        "cold"
+      ],
+      "digest": "9a572e10cae0d5ba875cd28722238b8c45822cff516051e1502a2310305545bb",
+      "average": [
+        2,
+        1
+      ]
+    },
+    "beta_approval_refused": "blend approval already binds other evidence"
+  },
+  "release": {
+    "blend": "orchard",
+    "flight": "alpha-flight",
+    "lot": "leaf-11",
+    "threshold": 3,
+    "scope": [
+      "hot"
+    ],
+    "unsupported": [
+      {
+        "water": "cold",
+        "blockers": [
+          {
+            "session": "sip-A",
+            "reasons": [
+              "order means differ (AB [6, 1] vs BA [-2, 1]): cup position is confounded with presentation order",
+              "1 over-limit palate control(s) on the candidate lot for this water (threshold 3)"
+            ]
+          }
+        ]
+      }
+    ],
+    "digest": "ee57aea1bfb24521134affee3a31719ab61c68271d4a2ca2330f37e9fb94bbf5",
+    "created": false
+  },
+  "production": {
+    "hot_batch": {
+      "batch": "candidate-hot-12",
+      "collection": "warehouse",
+      "blend": "orchard",
+      "water": "hot",
+      "count": 12,
+      "grams": {
+        "newleaf": 72,
+        "peel": 24
+      },
+      "approval": {
+        "blend": "orchard",
+        "flight": "sellable",
+        "scope": [
+          "hot",
+          "cold"
+        ],
+        "digest": "9a572e10cae0d5ba875cd28722238b8c45822cff516051e1502a2310305545bb",
+        "average": [
+          2,
+          1
+        ]
+      },
+      "release": {
+        "blend": "orchard",
+        "flight": "alpha-flight",
+        "lot": "leaf-11",
+        "threshold": 3,
+        "scope": [
+          "hot"
+        ],
+        "unsupported": [
+          {
+            "water": "cold",
+            "blockers": [
+              {
+                "session": "sip-A",
+                "reasons": [
+                  "order means differ (AB [6, 1] vs BA [-2, 1]): cup position is confounded with presentation order",
+                  "1 over-limit palate control(s) on the candidate lot for this water (threshold 3)"
+                ]
+              }
+            ]
+          }
+        ],
+        "digest": "ee57aea1bfb24521134affee3a31719ab61c68271d4a2ca2330f37e9fb94bbf5"
+      },
+      "allocations": [
+        {
+          "ingredient": "newleaf",
+          "lot": "leaf-11",
+          "grams": 72
+        },
+        {
+          "ingredient": "peel",
+          "lot": "zest-2",
+          "grams": 24
+        }
+      ],
+      "short": [],
+      "ready": true,
+      "total": 96,
+      "reused": true
+    },
+    "hot_retry_reused": true,
+    "cold_refusal": "water cold has no supported evidence in release for orchard",
+    "gift_refusal": "unknown packing batch",
+    "collection": "warehouse",
+    "label_digest": "d6da7fea7f5db2e3a5bb33bc051c9d0f7acd3327c7757639f837ed67db9b5969",
+    "audit": {
+      "batch": "candidate-hot-12",
+      "correct": true,
+      "lots": [],
+      "actual": {
+        "newleaf": 72,
+        "peel": 24
+      },
+      "collected": "warehouse",
+      "water": "hot",
+      "blend": "orchard",
+      "count": 12
+    },
+    "warehouse_pickups": {
+      "recipient": "warehouse",
+      "pouches": 12,
+      "rows": [
+        {
+          "batch": "candidate-hot-12",
+          "blend": "orchard",
+          "water": "hot",
+          "count": 12,
+          "grams": 96
+        }
+      ]
+    },
+    "legacy_batch": {
+      "batch": "legacy-house-hot-4",
+      "collection": "shop",
+      "blend": "house",
+      "water": "hot",
+      "count": 4,
+      "grams": {
+        "oldleaf": 24,
+        "peel": 8
+      },
+      "approval": {
+        "blend": "house",
+        "prior": "house-current",
+        "scope": [
+          "hot",
+          "cold"
+        ]
+      },
+      "release": null,
+      "allocations": [
+        {
+          "ingredient": "oldleaf",
+          "lot": "house-5",
+          "grams": 24
+        },
+        {
+          "ingredient": "peel",
+          "lot": "zest-2",
+          "grams": 8
+        }
+      ],
+      "short": [],
+      "ready": true,
+      "total": 32,
+      "reused": true
+    }
+  },
+  "reconciliation": {
+    "account": {
+      "blend": "orchard",
+      "gift_boxes": 0,
+      "pouches_in_gift_boxes": {
+        "hot": 0,
+        "cold": 0
+      },
+      "standalone": [
+        {
+          "blend": "orchard",
+          "water": "hot",
+          "standalone_pouches": 14
+        }
+      ],
+      "actual_material_grams": {
+        "newleaf": 84,
+        "peel": 28
+      },
+      "orders": []
+    },
+    "gift_orders": [],
+    "releases": [
+      {
+        "blend": "orchard",
+        "flight": "alpha-flight",
+        "lot": "leaf-11",
+        "threshold": 3,
+        "scope": [
+          "hot"
+        ],
+        "unsupported": [
+          {
+            "water": "cold",
+            "blockers": [
+              {
+                "session": "sip-A",
+                "reasons": [
+                  "order means differ (AB [6, 1] vs BA [-2, 1]): cup position is confounded with presentation order",
+                  "1 over-limit palate control(s) on the candidate lot for this water (threshold 3)"
+                ]
+              }
+            ]
+          }
+        ],
+        "digest": "ee57aea1bfb24521134affee3a31719ab61c68271d4a2ca2330f37e9fb94bbf5"
+      }
+    ],
+    "pantry": {
+      "leaf-11": {
+        "lot": "leaf-11",
+        "material": "newleaf",
+        "initial": 270,
+        "taken": 84,
+        "left": 186
+      },
+      "zest-2": {
+        "lot": "zest-2",
+        "material": "peel",
+        "initial": 270,
+        "taken": 36,
+        "left": 234
+      },
+      "house-5": {
+        "lot": "house-5",
+        "material": "oldleaf",
+        "initial": 270,
+        "taken": 24,
+        "left": 246
+      }
+    },
+    "packing_batches": [
+      "legacy-house-hot-4",
+      "candidate-hot-12",
+      "small-order"
+    ]
+  },
+  "restart_readback": {
+    "batch": "candidate-hot-12",
+    "purpose": "hot",
+    "retry_reused": true,
+    "leaf11": {
+      "lot": "leaf-11",
+      "material": "newleaf",
+      "initial": 270,
+      "taken": 84,
+      "left": 186
+    },
+    "audit_correct": true,
+    "cold_still_refused": "water cold has no supported evidence in release for orchard",
+    "release_scope": [
+      "hot"
+    ],
+    "gift_orders": [],
+    "reconcile": {
+      "blend": "orchard",
+      "gift_boxes": 0,
+      "pouches_in_gift_boxes": {
+        "hot": 0,
+        "cold": 0
+      },
+      "standalone": [
+        {
+          "blend": "orchard",
+          "water": "hot",
+          "standalone_pouches": 14
+        }
+      ],
+      "actual_material_grams": {
+        "newleaf": 84,
+        "peel": 28
+      },
+      "orders": []
+    },
+    "ledger_picks": [
+      {
+        "batch": "small-order",
+        "grams": 12
+      },
+      {
+        "batch": "candidate-hot-12",
+        "grams": 72
+      }
+    ]
+  }
+}

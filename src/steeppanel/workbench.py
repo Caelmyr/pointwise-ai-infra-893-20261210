@@ -9,6 +9,7 @@ from .cups import next_assignment, roster, verify_slips
 from .flights import Book, Notes, dossier, form_lookup, raw_totals, render_forms, repeated_cards, take_sample
 from .packing import Line, batch_audit, blend_turnover, daily, label, overlap_ingredients, pickup_summary, recent_picks, reconcile_label
 from .pantry import Pantry, by_lot_usage, feasible, inventory_delta, reorder_list, reservations, usage_by_ingredient
+from .release import GiftDesk, ReleaseBoard, lot_evidence
 from .scenarios import reference, score_span, weight_mask
 
 
@@ -19,6 +20,9 @@ class Room:
         self.catalog = blends = Catalog(connection,book)
         self.pantry = pantry = Pantry(connection)
         self.line = line = Line(connection,pantry,blends)
+        self.board = board = ReleaseBoard(connection,blends,book)
+        self.gifts = gifts = GiftDesk(connection,line,board)
+        line.gate = board
         notes = Notes(book)
         self.routes = {
             '/blend/water-doses':lambda name: strength_envelope(blends.blend(name)),
@@ -83,6 +87,15 @@ class Room:
             '/packing/label':lambda name: label(line,name),
             '/packing/audit':lambda name: batch_audit(line,name),
             '/packing/day':lambda limit=50: daily(line,limit),
+            '/flight/lot-evidence':lambda **v: lot_evidence(book,**v),
+            '/release/publish':board.publish,
+            '/release/read':board.read,
+            '/release/list':board.listing,
+            '/gift/assemble':gifts.assemble,
+            '/gift/deliver':gifts.deliver,
+            '/gift/read':gifts.read,
+            '/gift/list':gifts.list,
+            '/gift/reconcile':gifts.reconcile,
             '/diagnostics/reference':reference,
         }
 
